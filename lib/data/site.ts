@@ -1,0 +1,38 @@
+export const siteConfig = {
+  name: 'Muhammad Faisal Khan',
+  shortName: 'MFK',
+  title: 'Software Architect · Senior Software Engineer',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://faysalkhan.vercel.app',
+  description:
+    'Software Architect and hands-on Senior Software Engineer with 15+ years of experience, including 8 years of Java development, delivering enterprise applications, distributed systems, multi-cloud platforms, and web and mobile products.',
+  location: 'Karachi, Pakistan',
+  email: 'muhammadfaysal.khan7@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/muhammad-faisal-khan-3611a5b',
+  /** Set to the confirmed GitHub profile URL. While null, the GitHub action is shown as pending. */
+  github: (process.env.NEXT_PUBLIC_GITHUB_URL ?? null) as string | null,
+  googlePlay: 'https://play.google.com/store/apps/developer?id=Next.Level',
+  resumePath: '/resume.pdf',
+}
+
+export const navItems = [
+  { label: 'Home', href: '/#home' },
+  { label: 'Experience', href: '/#experience' },
+  { label: 'Projects', href: '/#projects' },
+  { label: 'Architecture', href: '/#architecture' },
+  { label: 'Expertise', href: '/#expertise' },
+  { label: 'About', href: '/#about' },
+  { label: 'Mobile Apps', href: '/#mobile-apps' },
+  { label: 'Contact', href: '/#contact' },
+] as const
+
+export const heroStats = [
+  { value: '15+', label: 'Years of Experience' },
+  { value: '8', label: 'Years of Java Experience' },
+  { value: '19', label: 'Published Mobile Apps' },
+] as const
+
+export const education = {
+  degree: 'Master of Computer Science',
+  institution: 'Karachi Institute of Economics and Technology (KIET)',
+  period: '2006 – 2008',
+}

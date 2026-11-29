@@ -1,0 +1,77 @@
+{
+  "name": "Muhammad Faisal Khan",
+  "title": "Senior Full Stack Developer | Hands-on Software Architect",
+  "summary": "15+ years of experience across enterprise backend systems, web interfaces and mobile applications.",
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "Node.js",
+    "Angular",
+    "PHP / Laravel",
+    "MySQL",
+    "Docker",
+    "Kubernetes",
+    "OpenStack",
+    "VMware",
+    "AWS"
+  ],
+  "experience": [
+    [
+      "iVolve Technology",
+      "Software Architect",
+      "Jan 2021 – May 2026",
+      "Led hands-on architecture and implementation for Cloud7, provider and payment integrations, and mentored three backend developers."
+    ],
+    [
+      "Cloudways",
+      "Lead Engineer",
+      "Nov 2018 – Dec 2020",
+      "Managed cloud hosting platform features and integrations."
+    ],
+    [
+      "10Pearls",
+      "Senior Software Engineer",
+      "Jul 2018 – Oct 2018",
+      "Java backend and Salesforce integration."
+    ],
+    [
+      "Mauqah Technology LLC",
+      "Senior Software Developer (Team Lead)",
+      "Sep 2015 – Jan 2018",
+      "Technical design, team guidance and client coordination."
+    ],
+    [
+      "Folio3",
+      "Senior Software Engineer",
+      "Jul 2008 – Apr 2015",
+      "Web and mobile application development."
+    ]
+  ],
+  "layers": [
+    [
+      "API Gateway / BFF",
+      "Client-facing API entry and backend coordination."
+    ],
+    [
+      "Orchestrator",
+      "Cloud provisioning and management workflows."
+    ],
+    [
+      "Billing & Invoice / Contract / User",
+      "Business services described in the CV."
+    ],
+    [
+      "Provider factory",
+      "Extensible abstract-class provider architecture: OpenStack, Huawei Cloud and VMware."
+    ],
+    [
+      "Payment gateway factory",
+      "Interface-based integration separating gateway-specific logic."
+    ]
+  ],
+  "linkedin": "https://linkedin.com/in/muhammad-faisal-khan-3611a5b",
+  "apps": "https://play.google.com/store/apps/developer?id=Next.Level",
+  "email": "muhammadfaysal.khan7@gmail.com",
+  "phone": "+92 314 4433815"
+}

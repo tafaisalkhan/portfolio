@@ -1,1 +1,18 @@
-fetch("profile.json").then(r=>{if(!r.ok)throw Error("Profile unavailable");return r.json()}).then(d=>{const el=id=>document.getElementById(id);const add=(parent,tag,value)=>{const n=document.createElement(tag);n.textContent=value;parent.append(n);return n};for(const k of ["name","title","summary"])el(k).textContent=d[k];d.skills.forEach(s=>add(el("skills"),"span",s));d.layers.forEach(([name,desc])=>{const box=add(el("layers"),"details","");add(box,"summary",name);add(box,"p",desc)});d.experience.forEach(([company,role,date,desc])=>{const box=add(el("jobs"),"article","");add(box,"h3",company+" — "+role);add(box,"small",date);add(box,"p",desc)});el("email").textContent=d.email;el("email").href="mailto:"+d.email;el("phone").textContent=d.phone;el("phone").href="tel:"+d.phone.replace(/\s/g,"");for(const k of ["linkedin","apps"])el(k).href=d[k]}).catch(()=>{document.getElementById("summary").textContent="Profile could not load. Run this site through a local web server or Vercel."});
+const root=document.documentElement;document.querySelector('#theme').onclick=()=>{root.classList.toggle('light');try{localStorage.theme=root.classList.contains('light')?'light':'dark'}catch(e){}};fetch('profile.json').then(r=>r.json()).then(p=>{document.querySelectorAll('[data-apps]').forEach(e=>e.textContent=p.apps);document.querySelector('#play').href=p.playStore}).catch(()=>{});
+
+(() => {
+ const el = document.getElementById('tagline');
+ if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const phrases = ['Senior Full Stack Developer','Hands-on Software Architect','Java & Spring Boot Specialist','Microservices Architect','Cloud Integration Engineer'];
+ let i=0, n=0, deleting=false;
+ function tick(){
+   const phrase=phrases[i];
+   n += deleting ? -1 : 1;
+   el.textContent=phrase.slice(0,n);
+   let delay=deleting?40:75;
+   if(!deleting && n===phrase.length){deleting=true;delay=1800;}
+   else if(deleting && n===0){deleting=false;i=(i+1)%phrases.length;delay=300;}
+   setTimeout(tick,delay);
+ }
+ el.textContent=''; tick();
+})();

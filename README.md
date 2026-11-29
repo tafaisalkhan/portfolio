@@ -1,2 +1,1 @@
-# Portfolio
-Upload the contents of this folder to a GitHub repository. Import it into Vercel, select Other as framework if needed, and deploy with no build command. Edit profile.json to update content; commit to the production branch to redeploy. For local preview run `python -m http.server 8000` in this folder and visit http://localhost:8000. Contact phone and email are public as approved. Downloadable CV is not included. Architecture is conceptual, not verified production topology.
+Extract all files into the website root. Open index.html or use Live Server. All navigation is on one page. Architecture image is static; the original CV still says 15 apps. Update profile.json and the HTML fallback count when needed.

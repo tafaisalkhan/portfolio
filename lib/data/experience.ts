@@ -26,7 +26,7 @@ export const experience: Experience[] = [
   },
   {
     company: '10Pearls',
-    role: 'Software Engineer',
+    role: 'Senior Software Engineer',
     period: 'July 2018 – October 2018',
     highlights: ['Java backend development', 'Salesforce-related integrations', 'JavaScript frontend development'],
   },

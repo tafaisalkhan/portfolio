@@ -19,6 +19,7 @@ export const navItems = [
   { label: 'Projects', href: '/#projects' },
   { label: 'Architecture', href: '/#architecture' },
   { label: 'Expertise', href: '/#expertise' },
+  { label: 'Certifications', href: '/#certifications' },
   { label: 'About', href: '/#about' },
   { label: 'Mobile Apps', href: '/#mobile-apps' },
   { label: 'Contact', href: '/#contact' },

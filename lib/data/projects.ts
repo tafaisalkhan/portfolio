@@ -25,7 +25,7 @@ export const projects: Project[] = [
     featured: true,
     purpose:
       'Enterprise multi-cloud platform supporting cloud provisioning, management, billing, contracts, IAM, and third-party integrations on Kubernetes.',
-    role: 'Software Architect — hands-on architecture and backend development',
+    role: 'Software Architect',
     contributions: [
       'Designed and implemented Java/Spring Boot microservices across API Gateway, BFF, Orchestrator, Billing, Contract, and User services',
       'Implemented SSO authentication on Keycloak (OIDC & SAML) while engineering fine-grained authorization directly inside Cloud7',
@@ -106,7 +106,7 @@ export const projects: Project[] = [
     featured: true,
     purpose:
       'Managed cloud hosting platform enabling customers to deploy, scale, and monitor web applications across cloud providers.',
-    role: 'Lead Engineer — full-stack platform development and AWS cloud integrations',
+    role: 'Lead Engineer',
     contributions: [
       'Built and maintained managed cloud hosting platform features using PHP (Laravel) on the backend and Angular on the frontend',
       'Containerized development and service workflows with Docker',
@@ -148,7 +148,7 @@ export const projects: Project[] = [
     featured: true,
     purpose:
       'An Atlassian Confluence plugin extending collaboration workflows and integrating with Confluence and Jira.',
-    role: 'Team Lead & Software Engineer — Confluence plugin development',
+    role: 'Team Lead / Senior Software Engineer',
     contributions: [
       'Developed the Eureka Confluence plugin using Java and the Confluence Plugin Framework',
       'Led engineering delivery and plugin development for Atlassian Confluence',

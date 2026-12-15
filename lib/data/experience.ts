@@ -38,7 +38,7 @@ export const experience: Experience[] = [
   },
   {
     company: 'Mauqah Technology LLC',
-    role: 'Senior Software Developer / Team Lead',
+    role: 'Team Lead / Senior Software Engineer',
     period: 'September 2015 – January 2018',
     highlights: ['Technical leadership', 'Project delivery', 'Client collaboration'],
   },

@@ -44,7 +44,7 @@ export const experience: Experience[] = [
   },
   {
     company: 'Folio3',
-    role: 'Senior Software Engineer',
+    role: 'Software Engineer / Senior Software Engineer',
     period: 'July 2008 – April 2015',
     highlights: ['Enterprise web and mobile development', 'Full software development lifecycle'],
   },

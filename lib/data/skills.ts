@@ -14,7 +14,7 @@ export const skillGroups: SkillGroup[] = [
     title: 'Backend',
     description: 'Server-side services, APIs, and enterprise integrations.',
     level: 'production',
-    skills: ['Java', 'Spring Boot', 'Spring Framework', 'Node.js', 'PHP', 'Laravel', 'REST APIs'],
+    skills: ['Java', 'Spring Boot', 'Spring Framework', 'Node.js', 'PHP', 'Laravel', 'C#'],
   },
   {
     id: 'architecture',
@@ -26,10 +26,10 @@ export const skillGroups: SkillGroup[] = [
       'Distributed Systems',
       'API Gateway',
       'Backend for Frontend',
-      'Factory Pattern',
       'OAuth 2.0',
       'SAML',
       'Cloud Integrations',
+	  'REST API',
     ],
   },
   {

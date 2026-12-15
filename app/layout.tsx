@@ -8,7 +8,7 @@ import './globals.css'
 const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans', display: 'swap' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono', display: 'swap' })
 
-const title = `${siteConfig.name} — Software Architect & Senior Software Engineer`
+const title = `${siteConfig.name} — ${siteConfig.title}`
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -16,12 +16,16 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     'Software Architect',
-    'Senior Software Engineer',
+    'Lead Java Engineer',
+    'Lead Engineer',
+    'Full Stack Developer',
     'Java',
     'Spring Boot',
     'Microservices',
     'Distributed Systems',
     'Multi-cloud',
+    'Kubernetes',
+    'Apache Kafka',
     'Karachi',
     'Remote',
   ],

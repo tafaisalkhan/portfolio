@@ -1,10 +1,10 @@
 export const siteConfig = {
   name: 'Muhammad Faisal Khan',
   shortName: 'MFK',
-  title: 'Software Architect | Senior Java Developer',
+  title: 'Software Architect | Lead Java Engineer | Lead Engineer | Full Stack Developer',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://faysalkhan.vercel.app',
   description:
-    'Senior Java Developer and Software Architect based in Karachi, Pakistan, with 15+ years of software development experience, including 8 years in Java. Specialized in Spring Boot, microservices, distributed systems, REST APIs and cloud-native applications. Available for remote opportunities worldwide.',
+    'Software Architect, Lead Java Engineer, Lead Engineer, and Full Stack Developer based in Karachi, Pakistan, with 15+ years of software development experience, including 8 years in Java. Specialized in Spring Boot, microservices, distributed systems, REST APIs, and cloud-native applications. Available for remote opportunities worldwide.',
   email: 'muhammadfaysal.khan7@gmail.com',
   location: 'Karachi, Pakistan · Remote Worldwide',
   linkedin: 'https://www.linkedin.com/in/muhammad-faisal-khan-3611a5b',

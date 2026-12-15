@@ -20,7 +20,7 @@ export function About() {
           <SectionHeading id="about-title" eyebrow="About" title="An architect who still ships code." />
           <Reveal className="space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
             <p>
-              I&apos;m a Software Architect and Senior Software Engineer with more than 15 years of experience
+              I&apos;m a Software Architect, Lead Java Engineer, Lead Engineer, and Full Stack Developer with more than 15 years of experience
               designing and building enterprise software. My work sits where architecture meets implementation:
               I define how systems fit together, and I stay hands-on in the Java and Spring Boot code that makes
               them run.

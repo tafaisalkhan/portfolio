@@ -12,7 +12,12 @@ const fadeUp = {
   show: { opacity: 1, y: 0 },
 }
 
-const titles = ['Senior Full Stack Developer', 'Hands-on Software Architect', 'Java & Spring Boot Specialist', 'Microservices Architect']
+const titles = [
+  'Software Architect',
+  'Lead Java Engineer',
+  'Lead Engineer',
+  'Full Stack Developer',
+]
 function TypingTitle() {
   const [text, setText] = useState(titles[0])
   useEffect(() => {
@@ -30,7 +35,7 @@ function TypingTitle() {
     timer = setTimeout(tick, 1800)
     return () => clearTimeout(timer)
   }, [])
-  return <><span className="sr-only">Senior Full Stack Developer and Hands-on Software Architect</span><span aria-hidden="true">{text}<span className="motion-safe:animate-pulse">|</span></span></>
+  return <><span className="sr-only">Software Architect, Lead Java Engineer, Lead Engineer, and Full Stack Developer</span><span aria-hidden="true">{text}<span className="motion-safe:animate-pulse">|</span></span></>
 }
 export function Hero({ resumeAvailable }: { resumeAvailable: boolean }) {
   return (

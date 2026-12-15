@@ -19,7 +19,7 @@ export default function Page() {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: siteConfig.name,
-    jobTitle: 'Software Architect',
+    jobTitle: siteConfig.title,
     email: `mailto:${siteConfig.email}`,
     address: {
       '@type': 'PostalAddress',

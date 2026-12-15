@@ -9,7 +9,7 @@ export function ArchitectureShowcase() {
         id="architecture-title"
         eyebrow="Architecture Showcase"
         title="How scalable platforms fit together."
-        description="An illustrative cloud-native architecture pattern of the kind I design and build. It is not a verified diagram of any specific employer's production infrastructure."
+        description="A reference cloud-native microservices pattern reflecting how I design distributed platforms — combining BFF, Keycloak (OIDC/SAML), Spring Boot services, Kafka, Redis, pluggable cloud/payment abstractions, and Kubernetes."
       />
 
       <Reveal>
@@ -20,7 +20,7 @@ export function ArchitectureShowcase() {
               <span className="sr-only">Open full-size architecture image</span>
             </a>
           ))}
-          <figcaption className="px-2 pt-3 pb-1 text-center text-xs text-muted-foreground">Illustrative reference architecture. Kafka is for internal messaging only; cloud and payment providers are accessed through their respective services. Click to enlarge.</figcaption>
+          <figcaption className="px-2 pt-3 pb-1 text-center text-xs text-muted-foreground">Illustrative reference architecture (not a proprietary employer diagram). Kafka powers internal messaging; cloud providers (Factory Method) and payment gateways (Strategy Pattern) are accessed through their respective services. Click to enlarge.</figcaption>
         </figure>
       </Reveal>
     </Section>

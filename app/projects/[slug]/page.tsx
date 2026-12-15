@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight, Check } from 'lucide-react'
@@ -101,6 +102,54 @@ export default async function ProjectPage({ params }: PageProps<'/projects/[slug
                 </li>
               ))}
             </ol>
+          </section>
+        ) : null}
+
+        {project.decisions ? (
+          <section aria-labelledby="decisions" className="border-t border-border py-10">
+            <h2 id="decisions" className="text-2xl font-semibold tracking-tight">
+              Key architectural decisions
+            </h2>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+              {project.decisions.map((decision) => (
+                <li key={decision.title} className="rounded-xl border border-border bg-card/50 p-5">
+                  <h3 className="font-medium">{decision.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{decision.detail}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
+        {project.diagram ? (
+          <section aria-labelledby="architecture-diagram" className="border-t border-border py-10">
+            <h2 id="architecture-diagram" className="text-2xl font-semibold tracking-tight">
+              Reference architecture
+            </h2>
+            <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-card p-2 shadow-sm md:p-3">
+              {(['light', 'dark'] as const).map((theme) => (
+                <a
+                  key={theme}
+                  href={project.diagram![theme]}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={theme === 'dark' ? 'hidden dark:block' : 'block dark:hidden'}
+                >
+                  <Image
+                    src={project.diagram![theme]}
+                    alt={project.diagram!.alt}
+                    width={1536}
+                    height={1024}
+                    sizes="(min-width: 1024px) 896px, 100vw"
+                    className="h-auto w-full rounded-xl"
+                  />
+                  <span className="sr-only">Open full-size architecture image</span>
+                </a>
+              ))}
+              <figcaption className="px-2 pt-3 pb-1 text-center text-xs text-muted-foreground">
+                {project.diagram.caption}
+              </figcaption>
+            </figure>
           </section>
         ) : null}
 

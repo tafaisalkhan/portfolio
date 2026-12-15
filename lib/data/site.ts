@@ -6,6 +6,7 @@ export const siteConfig = {
   description:
     'Senior Java Developer and Software Architect based in Karachi, Pakistan, with 15+ years of software development experience, including 8 years in Java. Specialized in Spring Boot, microservices, distributed systems, REST APIs and cloud-native applications. Available for remote opportunities worldwide.',
   email: 'muhammadfaysal.khan7@gmail.com',
+  location: 'Karachi, Pakistan · Remote Worldwide',
   linkedin: 'https://www.linkedin.com/in/muhammad-faisal-khan-3611a5b',
   /** Set to the confirmed GitHub profile URL. While null, the GitHub action is shown as pending. */
   github: (process.env.NEXT_PUBLIC_GITHUB_URL ?? null) as string | null,
